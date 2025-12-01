@@ -1,0 +1,28 @@
+{
+  "name": "home-app-library",
+  "version": "1.0.0",
+  "description": "Home server app library with health checking",
+  "scripts": {
+    "dev": "bun --bun next dev --turbopack",
+    "dev:ws": "bun run src/server.ts",
+    "dev:all": "bun run dev & bun run dev:ws",
+    "build": "bun --bun next build",
+    "start": "bun --bun next start",
+    "start:ws": "NODE_ENV=production bun run src/server.ts",
+    "start:all": "bun run start & bun run start:ws",
+    "bundle": "bash scripts/bundle.sh"
+  },
+  "dependencies": {
+    "next": "16.0.5",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "uuid": "12.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "1.3.3",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "@types/uuid": "10.0.0",
+    "typescript": "5.7.2"
+  }
+}
