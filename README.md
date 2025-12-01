@@ -2,6 +2,8 @@
 
 A self-hosted dashboard for managing and monitoring your home server applications.
 
+<img width="1661" height="521" alt="image" src="https://github.com/user-attachments/assets/385f1eb2-6a4b-41e8-812e-dcb1bcb20756" />
+
 ## Features
 
 - **App Management**: Add, edit, and delete applications with custom icons and URLs
